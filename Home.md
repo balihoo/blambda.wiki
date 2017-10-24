@@ -74,6 +74,8 @@ The required manifest `{function_name}.json` file contains all the lambda functi
 
 #### lambda function naming
 
+See [`test_lambda_manifest.py`](../../blob/develop/tests/test_lambda_manifest.py) and [`test_findfunc.py`](../../blob/develop/tests/test_findfunc.py) for more detailed examples on how lambda functions should be named / searched for.
+
 The directory and filename of the manifest json file are used to create a lambda function name.  For example, given the  following directory tree: 
 ```
 bundle

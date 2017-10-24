@@ -23,7 +23,7 @@ pip install -e {path-to-your-repo}
 ## Debugging with jetbrains products
 
 To use the intellij debugger, set up a run configuration using
-[`debug_runner.py`](../../blob/develop/debug_runner.py):
+[`debug_runner.py`](../../blob/develop/debug_runner.py).  The cmd-line arguments can be passed in using the `Script parameters` option:
 
 ![debugging configuration](images/debugging_blambda_intellij.png)
 

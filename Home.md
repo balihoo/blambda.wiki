@@ -2,7 +2,7 @@
 
 ## Initial Setup
 
-See the [README](../../blob/develop/README.md) for details on the initial setup and how to use blambda from the command-line.
+See the [README](https://github.com/balihoo/blambda/blob/develop/README.md) for details on the initial setup and how to use blambda from the command-line.
 
 ## Creating a dev environment
 
@@ -23,16 +23,16 @@ pip install -e {path-to-your-repo}
 ## Debugging with jetbrains products
 
 To use the intellij debugger, set up a run configuration using
-[`debug_runner.py`](../../blob/develop/debug_runner.py).  The cmd-line arguments can be passed in using the `Script parameters` option:
+[`debug_runner.py`](https://github.com/balihoo/blambda/blob/develop/debug_runner.py).  The cmd-line arguments can be passed in using the `Script parameters` option:
 
 ![debugging configuration](images/debugging_blambda_intellij.png)
 
 ## Basic structure
 
 blambda uses [Sub-commands](https://docs.python.org/3.6/library/argparse.html#sub-commands) for distinct 
-sets of functionality -- see [`blambda/__main__.py`](../../blob/develop/blambda/__main__.py) for the mapping of subcommands to code.
+sets of functionality -- see [`blambda/__main__.py`](https://github.com/balihoo/blambda/blob/develop/blambda/__main__.py) for the mapping of subcommands to code.
 
-See [`findfunc.py`](../../blob/develop/blambda/utils/findfunc.py) for details on how blambda searches a directory tree for lambda function code, and [`lambda_manifest.py`](../../blob/develop/blambda/utils/lambda_manifest.py) to see how blambda parses a manifest and uses the path to name and group functions.
+See [`findfunc.py`](https://github.com/balihoo/blambda/blob/develop/blambda/utils/findfunc.py) for details on how blambda searches a directory tree for lambda function code, and [`lambda_manifest.py`](https://github.com/balihoo/blambda/blob/develop/blambda/utils/lambda_manifest.py) to see how blambda parses a manifest and uses the path to name and group functions.
 
 ## The manifest file
 
@@ -74,7 +74,7 @@ The required manifest `{function_name}.json` file contains all the lambda functi
 
 #### lambda function naming
 
-See [`test_lambda_manifest.py`](../../blob/develop/tests/test_lambda_manifest.py) and [`test_findfunc.py`](../../blob/develop/tests/test_findfunc.py) for more detailed examples on how lambda functions should be named / searched for.
+See [`test_lambda_manifest.py`](https://github.com/balihoo/blambda/blob/develop/tests/test_lambda_manifest.py) and [`test_findfunc.py`](https://github.com/balihoo/blambda/blob/develop/tests/test_findfunc.py) for more detailed examples on how lambda functions should be named / searched for.
 
 The directory and filename of the manifest json file are used to create a lambda function name.  For example, given the  following directory tree: 
 ```

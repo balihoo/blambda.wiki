@@ -80,16 +80,6 @@ optional arguments:
 
  ```
 
-## blambda  --help
-
-```bash
-blambda-env                       dev_shaless.json                  .git/                             overrides.json                    schema                            
-branches                          dev_shas.json                     .gitignore                        python/                           stage_shaless.json                
-cloud_formation/                  ffdocs/                           .idea/                            .python-version                   stage_shas.json                   
-config.py.tt2                     fulfillment-lambda-functions.iml  node/                             README.md                         terraform/                        
-
- ```
-
 ## blambda exec --help
 
 ```bash

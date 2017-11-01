@@ -106,3 +106,36 @@ blambda deps rest/rest
 blambda deps rest
 ```
 
+# Common blambda errors
+
+When a "Lambda Functions" build in Bamboo errors out you'll want to 
+look at the logs kfirst ([here](https://build.office.balihoo.com/browse/RELEASE-LFDP-244/log)
+is an example).
+
+## `unable to find {function name}`
+
+There are a few possibilities when blambda can't find a 
+specific lambda function:
+
+- New/Unreleased Lambda function?
+
+    - New functions won't be automatically built in dev bamboo jobs
+    -- you need to run an explicit build (using `this.package`).
+
+- Typo in the name?
+
+If neither of these is the case, you'll probably want to look at  
+[findfunc.py](https://github.com/balihoo/blambda/blob/develop/blambda/utils/findfunc.py).
+
+## Dependency issues
+
+Each lambda function has its own dependencies 
+(managed from manifest.json) - we've seen a few cases where
+dependencies can get in a bad state (e.g. python/node.js import 
+errors).  In this case, the easiest thing to try is a clean
+reinstall of all the lambda function's dependencies:   
+
+```bash
+blambda deps {function_name} --clean
+```
+
